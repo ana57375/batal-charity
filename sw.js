@@ -1,8 +1,8 @@
 // Batal Charity service worker. The build fills in the version and file list.
 // It serves this app's own files from the device. It never sees financial data.
 const PREFIX = 'batal-charity-';
-const CACHE = PREFIX + '768467c77284';
-const FILES = ["./","./assets/alexandria-arabic-wght-normal-Cm_icS1p.woff2","./assets/alexandria-latin-wght-normal-Tg-CVD3C.woff2","./assets/index-Brf46-PJ.css","./assets/index-_9mbuaO-.js","./assets/pdf-xhKRjlhH.js","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon.svg","./icons/maskable-512.png","./manifest.webmanifest"];
+const CACHE = PREFIX + 'ee3468d21beb';
+const FILES = ["./","./assets/alexandria-arabic-wght-normal-Cm_icS1p.woff2","./assets/alexandria-latin-wght-normal-Tg-CVD3C.woff2","./assets/index-CN-W8lyM.css","./assets/index-CSiX1h0i.js","./assets/pdf-B81eDJYm.js","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon.svg","./icons/maskable-512.png","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))));
